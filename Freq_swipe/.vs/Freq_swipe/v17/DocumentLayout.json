@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HWANG\\source\\repos\\DCSP\\Freq_swipe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{733D10C1-F579-4F6B-8DCD-31CAA6B519DE}|Freq_swipe.vcxproj|C:\\Users\\HWANG\\source\\repos\\DCSP\\Freq_swipe\\freq_swipe.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{733D10C1-F579-4F6B-8DCD-31CAA6B519DE}|Freq_swipe.vcxproj|solutionrelative:freq_swipe.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "freq_swipe.c",
+              "DocumentMoniker": "C:\\Users\\HWANG\\source\\repos\\DCSP\\Freq_swipe\\freq_swipe.c",
+              "RelativeDocumentMoniker": "freq_swipe.c",
+              "ToolTip": "C:\\Users\\HWANG\\source\\repos\\DCSP\\Freq_swipe\\freq_swipe.c",
+              "RelativeToolTip": "freq_swipe.c",
+              "ViewState": "AgIAAOgBAAAAAAAAAAAAABsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-05-22T07:04:39.969Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HWANG\\source\\repos\\DCSP\\Motor_modeling\\motor_model_static\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B068955D-9FC2-4881-98D5-019E31C20E87}|motor_model_static.vcxproj|C:\\Users\\HWANG\\source\\repos\\DCSP\\Motor_modeling\\motor_model_static\\motor_model_static.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B068955D-9FC2-4881-98D5-019E31C20E87}|motor_model_static.vcxproj|solutionrelative:motor_model_static.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "motor_model_static.c",
+              "DocumentMoniker": "C:\\Users\\HWANG\\source\\repos\\DCSP\\Motor_modeling\\motor_model_static\\motor_model_static.c",
+              "RelativeDocumentMoniker": "motor_model_static.c",
+              "ToolTip": "C:\\Users\\HWANG\\source\\repos\\DCSP\\Motor_modeling\\motor_model_static\\motor_model_static.c*",
+              "RelativeToolTip": "motor_model_static.c*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-05-08T11:16:28.242Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

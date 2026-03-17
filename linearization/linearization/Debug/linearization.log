@@ -1,0 +1,10 @@
+﻿  linearlization.c
+C:\Users\HWANG\source\repos\DCSP\linearization\linearlization.c(413,37): warning C4244: '함수': 'double'에서 'bool32'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\HWANG\source\repos\DCSP\linearization\linearlization.c(414,37): warning C4244: '함수': 'double'에서 'bool32'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\HWANG\source\repos\DCSP\linearization\linearlization.c(455,7): warning C4013: 'kbhit'이(가) 정의되지 않았습니다. extern은 int형을 반환하는 것으로 간주합니다.
+C:\Users\HWANG\source\repos\DCSP\linearization\linearlization.c(459,40): warning C4244: '함수': 'double'에서 'bool32'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\HWANG\source\repos\DCSP\linearization\linearlization.c(460,40): warning C4244: '함수': 'double'에서 'bool32'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\HWANG\source\repos\DCSP\linearization\linearlization.c(484,38): warning C4244: '함수': 'double'에서 'bool32'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\HWANG\source\repos\DCSP\linearization\linearlization.c(513,37): warning C4244: '함수': 'double'에서 'bool32'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\HWANG\source\repos\DCSP\linearization\linearlization.c(338,8): warning C4047: '초기화 중': 'char'의 간접 참조 수준이 'char [1]'과(와) 다릅니다.
+  linearization.vcxproj -> C:\Users\HWANG\source\repos\DCSP\linearization\Debug\linearization.exe

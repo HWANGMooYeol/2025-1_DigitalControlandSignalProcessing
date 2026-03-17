@@ -1,0 +1,14 @@
+﻿  main2.c
+C:\Users\HWANG\source\repos\DigitalControl\DCSP_LoopBackTest\main2.c(216,37): warning C4244: '함수': 'double'에서 'bool32'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\HWANG\source\repos\DigitalControl\DCSP_LoopBackTest\main2.c(223,7): warning C4013: 'kbhit'이(가) 정의되지 않았습니다. extern은 int형을 반환하는 것으로 간주합니다.
+C:\Users\HWANG\source\repos\DigitalControl\DCSP_LoopBackTest\main2.c(225,40): warning C4244: '함수': 'double'에서 'bool32'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\HWANG\source\repos\DigitalControl\DCSP_LoopBackTest\main2.c(226,40): warning C4244: '함수': 'double'에서 'bool32'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\HWANG\source\repos\DigitalControl\DCSP_LoopBackTest\main2.c(246,38): warning C4244: '함수': 'double'에서 'bool32'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\HWANG\source\repos\DigitalControl\DCSP_LoopBackTest\main2.c(269,37): warning C4244: '함수': 'double'에서 'bool32'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\HWANG\source\repos\DigitalControl\DCSP_LoopBackTest\main2.c(284,18): warning C4473: 'fprintf': 서식 문자열에 대한 인수가 충분하게 전달되지 않았습니다.
+      C:\Users\HWANG\source\repos\DigitalControl\DCSP_LoopBackTest\main2.c(284,18):
+      자리 표시자 및 해당 매개 변수에는 variadic 인수가 5개 필요하지만 3개가 제공되었습니다.
+      C:\Users\HWANG\source\repos\DigitalControl\DCSP_LoopBackTest\main2.c(284,18):
+      누락된 variadic 인수 4이(가) 서식 문자열 '%20.10f'에 필요합니다.
+  
+  DCSP_LoopBackTest.vcxproj -> C:\Users\HWANG\source\repos\DigitalControl\DCSP_LoopBackTest\Debug\DCSP_LoopBackTest.exe

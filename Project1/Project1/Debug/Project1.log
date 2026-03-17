@@ -1,0 +1,8 @@
+﻿  test.cpp
+C:\Users\HWANG\source\repos\DCSP\Project1\test.cpp(29,6): warning C4326: 'main'의 반환 형식이 'int'이어야 하는데 'void'입니다.
+C:\Users\HWANG\source\repos\DCSP\Project1\test.cpp(83,48): warning C4244: '인수': 'double'에서 'bool32'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\HWANG\source\repos\DCSP\Project1\test.cpp(84,48): warning C4244: '인수': 'double'에서 'bool32'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\HWANG\source\repos\DCSP\Project1\test.cpp(104,40): warning C4244: '인수': 'double'에서 'bool32'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\HWANG\source\repos\DCSP\Project1\test.cpp(105,40): warning C4244: '인수': 'double'에서 'bool32'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\HWANG\source\repos\DCSP\Project1\test.cpp(31,11): warning C4101: 'pFile' :참조되지 않은 지역 변수입니다.
+  Project1.vcxproj -> C:\Users\HWANG\source\repos\DCSP\Project1\Debug\Project1.exe
